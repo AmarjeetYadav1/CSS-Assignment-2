@@ -1,0 +1,104 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') no-repeat center center/cover;
+    font-family: Arial, sans-serif;
+    /* border: 5px color(srgb red rgb(71, 237, 71) blue); */
+
+}
+
+.container {
+    border: 5px solid limegreen;
+    padding: 10px;
+    min-height: 100vh;
+}
+.top-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.box {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    font-style: italic;
+    border: 2px solid red;
+    border-radius: 15px;
+    text-align: center;
+    width: 30%;
+}
+.register-box{
+    border: 2px dashed red;
+    color: red;
+    padding: 20px;
+    text-align: center;
+    margin: auto;
+    width: 30%;
+    background-color: black;
+}
+.register-box h2{
+    margin-bottom: 20px;
+}
+.register-box label{
+    font-weight: bold;
+    color: red;
+}
+.register-box input{
+    padding: 5px;
+    width: 80%;
+    margin-bottom: 10px;
+}
+.register-box button{
+    background-color: black;
+    color: white;
+    border: 2px solid red;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.circle{
+    width: 250px;
+    height: 250px;
+    background-color: teal;
+    color: black;
+    border-radius: 50%;
+    text-align: center;
+    margin: 20px;
+    padding-top: 60px;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: bold;
+}
+.menu-btn {
+    background-color: black;
+    color: white;
+    border: 2px solid red;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px 30px;
+    margin: 20px auto;
+    width: 150px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.menu-section{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+margin-top: 20px;
+
+}
+.menu-box{
+    background-color: aqua;
+    width: 28%;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+.menu-box h3{
+    margin-bottom: 10px;
+}
+.menu-box ul{
+    padding: 20px;
+}
